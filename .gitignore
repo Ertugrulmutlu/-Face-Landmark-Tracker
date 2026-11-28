@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+runs/
+model/*.caffemodel
+model/lbfmodel.yaml
+output/annotated.mp4
